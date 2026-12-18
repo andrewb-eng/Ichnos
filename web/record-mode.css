@@ -1,0 +1,6 @@
+.takes select{width:100%;display:block;margin:10px 0 20px;padding:12px;font:inherit;color:inherit;background:white;border:1px solid var(--line);border-radius:6px}
+.takes label,.take-link{font-weight:700}
+.take-link{display:block;margin-top:12px}
+.takes details{margin-top:24px}
+.takes #take{justify-self:center;width:100%;background:black;aspect-ratio:16/9}
+#notice{margin-top:10px}

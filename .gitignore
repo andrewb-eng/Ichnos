@@ -1,0 +1,28 @@
+.DS_Store
+__pycache__/
+.venv/
+work/
+pursuit-*.json
+ichnos-*.json
+/Start Pursuit.command
+web/clips/
+web/models/*.task
+web/models/*.mjs
+web/models/wasm/
+
+web/twenty/
+web/three/
+web/four/
+web/five/
+web/blind/
+web/library.js
+
+# Local experiment notes, analysis and recordings
+/sessions/
+/lab/
+*.mp4
+*.webm
+*.f32
+*.motion
+.env
+.env.*
